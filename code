@@ -1,0 +1,22 @@
+
+
+#include <Wire.h>
+const int ledpin = 5;
+#define soil_moisture_pin 4
+void setup() {
+  Serial.begin(9600);
+  
+pinMode(ledpin,OUTPUT);
+}
+
+void loop() {
+ if (analogRead(soil_moisture_pin)<1900){
+  digitalWrite(ledpin,LOW);
+  
+ }
+else {
+  digitalWrite(ledpin,HIGH);
+  
+}
+
+}
